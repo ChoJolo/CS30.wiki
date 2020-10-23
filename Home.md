@@ -5,5 +5,5 @@
 
 **Language:** QBasic (qb64) 
 
-_if you find my code helpful then share your experience with me! _
+_if you find my code helpful then share your experience with me!_
 
