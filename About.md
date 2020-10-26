@@ -1,5 +1,5 @@
 # CS30 
-**Intro:** Hello, readers. My name is anthony, age 19.  
+**Intro:** Hello readers. My name is anthony, age 19.  
 
 **Purpose:** to document and share my experience at my school's CS30 program 
 
